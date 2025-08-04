@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.todo-container {
+  background: rgb(123, 204, 245);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 350px;
+}
+h2 {
+  text-align: center;
+  color: black;
+}
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  margin-right: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+button {
+  padding: 10px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+li {
+  padding: 10px;
+  background: #f1f1f1;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.completed{
+    text-decoration: line-through;
+    color: #f5051d;
+}
+.task-text{
+    flex: 1;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.btn-group button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 3px;
+  color: rgb(248, 250, 249);
+  cursor: pointer;
+}
+.edit-btn {
+  background-color: #007bff;
+}
+.delete-btn {
+  background-color: #dc3545;
+}
